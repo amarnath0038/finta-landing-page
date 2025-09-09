@@ -34,7 +34,7 @@ export const Navbar = () => {
                 </Link>
             ))
         }
-        <button className='px-4 py-2 bg-[#2579F4] text-white text-sm font-bold rounded-lg shadow-lg text-shadow-md'>
+        <button className='px-4 py-2 bg-[#2579F4] hover:bg-[#2262C7] text-white text-sm font-bold rounded-lg shadow-lg text-shadow-md cursor-pointer'>
             Get Started
         </button>
         </div>
